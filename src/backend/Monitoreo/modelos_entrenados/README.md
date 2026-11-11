@@ -3,9 +3,9 @@
 | File | Tracked | Provenance |
 |------|---------|------------|
 | `haarcascade_frontalface_default.xml` | yes | OpenCV Haar cascade for frontal face detection. Copyright (c) 2000, Intel Corporation; redistributed under the OpenCV BSD-3-Clause licence. Not trained by the authors. |
-| `keras_model.h5`, `labels.txt` | yes | Facial-expression classifier. |
-| `keras_model2.h5`, `labels2.txt` | yes | Distracting-object classifier. |
-| `model.h5` | yes | Drowsiness classifier. |
+| `model.h5` | yes | Weights of the facial-expression CNN (four convolutional, three pooling and two dense layers, 48x48 greyscale input, 7 expression classes). The architecture is defined in `../reconocimiento.py`, which loads these weights. |
+| `keras_model2.h5`, `labels2.txt` | yes | Distracting-object classifier used by the system (`../reconocimiento.py` loads it): MobileNetV2 feature extractor (width multiplier 0.35, 224x224 RGB input) with a 100-unit dense layer and a 7-class softmax output. |
+| `keras_model.h5`, `labels.txt` | yes | Earlier 15-class version of the distracting-object classifier, same architecture. Not loaded by the code; kept for provenance. |
 | `reconocedor_facial.xml` | **no** | Per-child LBPH face-identity recogniser. Generated at run time; never committed. |
 
 ## Why the face-identity recogniser is not distributed
@@ -38,14 +38,15 @@ regenerated from scratch on every enrolment.
 
 | Model | Training data | Reported accuracy |
 |-------|---------------|-------------------|
-| Facial expression | FER-2013 (48x48 greyscale, 7 expression classes). Evaluated on 7,178 held-out FER-2013 images; 50 epochs, batch size 64. | 86.28% training, 81% validation |
-| Distracting object | 15 object classes (eraser, bottle, mobile phone, notebook, pen, pencil, laptop, glasses, backpack, plate, ruler, sharpener, scissors, USB stick, glass), 25 images per class, sourced from iStock. | see manuscript |
-| Drowsiness | eye-state classification over the detected face region. | see manuscript |
+| Facial expression (`model.h5`) | FER-2013 (48x48 greyscale, 7 expression classes): the 28,709 images of the training partition for training and the 7,178 images of the two test partitions as held-out set; 50 epochs, batch size 64. | 86.28% training, 81% on the held-out set (monitored during training, so an upper bound) |
+| Distracting object (`keras_model2.h5`) | Seven classes: eraser, bottle, mobile phone, backpack, pencil sharpener, scissors, drinking glass (`labels2.txt`). | not reported |
+| Distracting object, earlier version (`keras_model.h5`) | Fifteen classes: eraser, bottle, mobile phone, notebook, pen, pencil, laptop, glasses, backpack, plate, ruler, sharpener, scissors, USB stick, drinking glass (`labels.txt`). | not reported |
 
-The 15 object image sets are **not** redistributed here: the source images are
-licensed stock content whose licence does not permit redistribution of the
-original files. The class list and the per-class count above are provided so
-that the training set can be reconstituted from an equivalent source.
+Drowsiness is not detected by a trained model: it is derived geometrically from MediaPipe Face Mesh landmarks (see `../reconocimiento.py`).
+
+### How the object classifiers were built
+
+Both object classifiers were exported from Google Teachable Machine (image project). The evidence is in the files themselves: the architecture is Teachable Machine's transfer-learning model (a MobileNetV2 feature extractor with width multiplier 0.35 and a 224x224 input, followed by a 100-unit dense layer and the class layer), the layer names (`dense_Dense1`, `dense_Dense2`, `model1`) are those that TensorFlow.js gives when the browser model is converted to Keras, and `labels*.txt` use Teachable Machine's `index name` format. Teachable Machine does not keep the training images inside the exported model, and the images used were not stored in this repository or in its predecessor (`CarlosAlmeida2000/ProyectoTorddis`). The PNG files in `../../media/Objetos/` are the icons shown in the mobile application, one per class, not training data. The number and source of the training images therefore cannot be documented from the deposited material.
 
 ### Known limitations
 

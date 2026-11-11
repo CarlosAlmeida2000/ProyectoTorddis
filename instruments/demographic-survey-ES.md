@@ -1,28 +1,24 @@
-# Encuesta demográfica — versión en español
+# Encuesta demográfica — versión en español (texto administrado)
 
-Datos demográficos recolectados de cada tutor antes de la sesión piloto. Todos los campos se responden en formato de opciones cerradas o rangos, y se pseudonimizan antes de ser depositados en el repositorio (véase `../data/data-dictionary.md`).
+Preguntas que respondió cada tutor al inicio de la evaluación, reproducidas literalmente tal como se administraron. Fuente: hoja de cálculo original de la evaluación, `../evaluation/Resultados de evaluaciones.xlsx`., hojas «Cuestionario Demografico» y «Datos estudiantes».
 
-## Datos del tutor
+## Preguntas al tutor
 
-| Campo | Formato | Categorías |
-|-------|---------|------------|
-| Edad | rango de 5 años | 25–29, 30–34, 35–39, 40–44, 45–49, 50–54, 55–59, 60–65 |
-| Género | opción única | Femenino, Masculino, Otro/prefiero no responder |
-| Nivel educativo alcanzado | opción única | Primaria, Secundaria, Superior (técnico), Superior (universitario), Postgrado |
-| Ocupación principal | opción única | Trabajo remunerado, Trabajo doméstico no remunerado, Estudiante, Jubilado/a |
-| Área de residencia | opción única | Urbana, Rural |
-| Tipo de conexión a internet en el domicilio | opción única | Fibra óptica, ADSL, Datos móviles, Mixta |
-| Tiempo diario dedicado a supervisar las tareas escolares del/de la niño/a | horas | Valor decimal 0.5 a 4 h |
+| # | Pregunta | Respuestas registradas |
+|---|----------|------------------------|
+| 1 | Edad | años |
+| 2 | Seleccione su nivel de educación | Primaria, Secundaria, Superior |
+| 3 | Sexo | F, M |
+| 4 | ¿Cómo ha sido su tarea como padre/madre en el proceso de monitorear la distracción de su hijo(a) cuando él/ella está realizando sus tareas escolares? | Fácil, Regular, Complejo |
+| 5 | ¿Con qué frecuencia monitorea las actividades escolares de su hijo(a)? | A veces, Casi siempre, Siempre |
+| 6 | ¿Qué estrategias ha aplicado para que su hijo(a) logre una concentración durante la realización de sus tareas escolares? | respuesta libre |
 
-## Datos del/de la estudiante monitoreado/a
+## Datos del hogar y del niño registrados por el equipo
 
-| Campo | Formato | Categorías |
-|-------|---------|------------|
-| Edad | años cumplidos | 7 a 12 |
-| Nivel escolar | opción única | Primaria (1º–6º), Secundaria básica (7º–8º) |
+Edad del niño, zona de residencia (rural o urbana), ocupación del tutor, tiempo diario dedicado a supervisar las tareas (horas), tipo de institución educativa (fiscal o particular) y tipo de servicio de internet (wifi, datos móviles o ambos).
 
-## Notas de aplicación
+## Datos depositados
 
-- La encuesta se aplicó en formato papel al inicio de la sesión.
-- No se solicitaron nombres, apellidos, documentos de identidad, direcciones, teléfonos ni correos electrónicos.
-- Los datos se transcribieron a un archivo `likert-effectiveness.csv` (véase `../data/raw/`) con el identificador pseudónimo `G01`…`G12`.
+- Preguntas 4 a 6: `../data/raw/demographic-survey.csv`.
+- Edad, nivel educativo y sexo del tutor, y los datos del hogar y del niño: `../data/raw/likert-effectiveness.csv`, una fila por par tutor–niño.
+- Identificadores seudónimos `P01`–`P19`; no se depositan nombres, documentos de identidad, direcciones, teléfonos ni correos.

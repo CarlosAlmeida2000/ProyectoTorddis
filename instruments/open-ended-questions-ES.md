@@ -1,26 +1,18 @@
-# Preguntas abiertas — versión en español
+# Preguntas abiertas — versión en español (texto administrado)
 
-Preguntas de respuesta libre adjuntas al cuestionario SUS para obtener retroalimentación cualitativa sobre las fortalezas del sistema Torddis y sus áreas de mejora.
+Ocho preguntas de respuesta libre que los 19 tutores respondieron al final del cuestionario SUS, una vez por tutor. El texto se reproduce literalmente tal como se administró. Fuente: hoja de cálculo original de la evaluación, `../evaluation/Resultados de evaluaciones.xlsx`., hoja «Preguntas abiertas».
 
 ## Preguntas
 
-1. ¿Qué aspectos del sistema Torddis le resultaron más útiles durante la sesión de acompañamiento?
-2. ¿Qué aspectos del sistema encontró difíciles o poco intuitivos?
-3. ¿Cree que el/la estudiante se comportó de forma distinta al saber que Torddis lo/la observaba? ¿En qué sentido?
-4. ¿Detectó algún momento en el que el dispositivo no reconoció correctamente al/a la estudiante, su expresión, su somnolencia o algún objeto? Describa la situación.
-5. ¿Qué cambios propondría en la aplicación móvil para que sea más fácil de usar?
-6. ¿Qué cambios propondría en el dispositivo IoT (forma, tamaño, colores, sonido) para que sea más aceptado por el/la niño/a?
-7. ¿Considera que Torddis complementa o sustituye su rol como tutor/a? Explique.
-8. ¿Recomendaría Torddis a otras familias? ¿Por qué?
+1. En general, ¿cuál es su opinión del sistema?
+2. ¿Le agradaron los sonidos y/o luces que contiene el dispositivo Torddis? Responda sí o no y el motivo.
+3. ¿Le agradó el diseño de pantalla que contiene la aplicación móvil Torddis? Responda sí o no y el motivo.
+4. ¿Le parece adecuada la forma de visualizar los datos del monitoreo de distracción de su hijo(a) en la aplicación móvil Torddis? Responda sí o no y las sugerencias.
+5. ¿Cree usted que este sistema le ayudaría a mejorar la concentración de su hijo(a) de tal forma que usted se mantenga informado(a) cuando el menor se encuentre distraído? Responda sí o no y el motivo.
+6. ¿Considera que hay algo que se debería mejorar en el sistema Torddis (Dispositivo y Aplicación móvil)? ¿Qué?
+7. ¿Estaría usted dispuesto a continuar utilizando el sistema Torddis? Responda sí o no y el motivo.
+8. ¿Les recomendaría este sistema a otras personas interesadas en monitorear la distracción de los niños(as) cuando realizan las tareas escolares? Responda sí o no y el motivo.
 
-## Protocolo de redacción y pseudonimización
+## Respuestas
 
-Antes de depositar las respuestas en el repositorio, se sustituyen los siguientes tipos de información identificable:
-
-- Nombres propios (personas) → `[NOMBRE]`
-- Nombres de lugares más finos que la provincia → `[LUGAR]`
-- Nombres de instituciones educativas → `[COLEGIO]`
-- Nombres de lugares de trabajo → `[TRABAJO]`
-- Direcciones, teléfonos o cualquier dato de contacto → `[CONTACTO]`
-
-Este protocolo está descrito con más detalle en `../ethics/data-management-plan.md`.
+Las 152 respuestas (19 tutores × 8 preguntas) están en `../data/raw/open-ended-responses.csv`, con el identificador seudónimo del tutor (`P01`–`P19`) y el número de pregunta. Antes del depósito se sustituyó cualquier dato identificable (nombres de personas, lugares más precisos que la provincia, instituciones educativas, lugares de trabajo y datos de contacto); el protocolo está en `../ethics/data-management-plan.md`.

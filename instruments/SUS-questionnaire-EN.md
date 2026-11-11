@@ -1,4 +1,4 @@
-# System Usability Scale (SUS) — English reference version
+# System Usability Scale (SUS) — English translation
 
 The System Usability Scale was originally developed by John Brooke (1996). It is administered as a 10-item Likert-scale questionnaire, with each item rated from **1 = Strongly disagree** to **5 = Strongly agree**. It was administered to the 19 participating guardians at the end of the monitored controlled session.
 
@@ -21,18 +21,20 @@ The qualitative interpretation of the score follows Bangor et al. (2008):
 
 ## Items
 
+English translation of the items as administered in Spanish (see `SUS-questionnaire-ES.md`); they follow Brooke's original items, adapted to the Torddis system.
+
 | # | Statement | Scale |
 |---|-----------|-------|
-| 1 | I think that I would like to use this system frequently. | 1–5 |
+| 1 | I would like to use the Torddis system frequently. | 1–5 |
 | 2 | I found the system unnecessarily complex. | 1–5 |
 | 3 | I thought the system was easy to use. | 1–5 |
-| 4 | I think that I would need the support of a technical person to be able to use this system. | 1–5 |
-| 5 | I found the various functions in this system were well integrated. | 1–5 |
-| 6 | I thought there was too much inconsistency in this system. | 1–5 |
-| 7 | I would imagine that most people would learn to use this system very quickly. | 1–5 |
-| 8 | I found the system very cumbersome to use. | 1–5 |
-| 9 | I felt very confident using the system. | 1–5 |
-| 10 | I needed to learn a lot of things before I could get going with this system. | 1–5 |
+| 4 | I would need technical or instructor support to use the system. | 1–5 |
+| 5 | I found the various system functions to be well integrated (forming a coherent whole). | 1–5 |
+| 6 | I thought the system had too many inconsistencies. | 1–5 |
+| 7 | I imagine most people would learn to use the system very quickly. | 1–5 |
+| 8 | I found the system very difficult to use. | 1–5 |
+| 9 | I felt very confident/comfortable using the system. | 1–5 |
+| 10 | I needed to learn many things before I could use the system. | 1–5 |
 
 ## References
 

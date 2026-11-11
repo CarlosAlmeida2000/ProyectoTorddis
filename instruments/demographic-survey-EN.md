@@ -1,28 +1,24 @@
-# Demographic survey — English version
+# Demographic survey — English translation
 
-Demographic data collected from each guardian before the pilot session. All fields are answered as closed options or ranges and are pseudonymised before being deposited in the repository (see `../data/data-dictionary.md`).
+Questions answered by each guardian at the start of the evaluation. The Spanish text as administered is in `demographic-survey-ES.md`. Source: the original evaluation workbook, `../evaluation/Resultados de evaluaciones.xlsx`., sheets "Cuestionario Demografico" and "Datos estudiantes".
 
-## Guardian data
+## Questions to the guardian
 
-| Field | Format | Categories |
-|-------|--------|------------|
-| Age | 5-year range | 25–29, 30–34, 35–39, 40–44, 45–49, 50–54, 55–59, 60–65 |
-| Gender | single choice | Female, Male, Other / Prefer not to say |
-| Highest completed education level | single choice | Primary, Secondary, Higher (technical), Higher (university), Postgraduate |
-| Main occupation | single choice | Paid work, Unpaid domestic work, Student, Retired |
-| Area of residence | single choice | Urban, Rural |
-| Domestic internet connection type | single choice | Optical fibre, ADSL, Mobile data, Mixed |
-| Daily time spent supervising the child's schoolwork | hours | Decimal value 0.5 to 4 h |
+| # | Question | Recorded answers |
+|---|----------|------------------|
+| 1 | Age | years |
+| 2 | Select your education level | Primary, Secondary, Higher |
+| 3 | Sex | F, M |
+| 4 | How has your task as a parent been in monitoring your child's distraction while he or she is doing schoolwork? | Easy, Average, Challenging |
+| 5 | How often do you monitor your child's school activities? | Sometimes, Almost always, Always |
+| 6 | What strategies have you applied so that your child manages to concentrate while doing schoolwork? | free text |
 
-## Monitored student data
+## Household and child data recorded by the team
 
-| Field | Format | Categories |
-|-------|--------|------------|
-| Age | completed years | 7 to 12 |
-| School level | single choice | Primary (grades 1–6), Lower secondary (grades 7–8) |
+Child's age, area of residence (rural or urban), guardian's occupation, daily time spent supervising schoolwork (hours), type of school (state or private) and type of internet service (Wi-Fi, mobile data or both).
 
-## Administration notes
+## Deposited data
 
-- The survey was administered on paper at the beginning of the session.
-- No names, surnames, identification documents, addresses, phone numbers or e-mail addresses were requested.
-- Data were transcribed into the file `likert-effectiveness.csv` (see `../data/raw/`) with pseudonymous identifiers `G01`…`G12`.
+- Questions 4 to 6: `../data/raw/demographic-survey.csv`.
+- Guardian's age, education and sex, and the household and child data: `../data/raw/likert-effectiveness.csv`, one row per guardian–child pair.
+- Pseudonymous identifiers `P01`–`P19`; no names, identity documents, addresses, phone numbers or e-mail addresses are deposited.

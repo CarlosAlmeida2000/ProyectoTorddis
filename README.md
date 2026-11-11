@@ -278,7 +278,7 @@ The study underlying this repository was reviewed and approved by the Research C
 
 - Written informed consent was obtained from every guardian on behalf of the child (`ethics/informed-consent-template-ES.md`).
 - Children provided verbal assent before each session (`ethics/minor-assent-template-ES.md`).
-- Every personal identifier (names, addresses, government IDs, exact ages) was removed before deposition in this repository. Only pseudonymous identifiers `G01`–`G12` and the derived responses appear in the datasets.
+- Every personal identifier (names, addresses, government IDs, exact ages) was removed before deposition in this repository. Only pseudonymous identifiers (`P01`–`P19` for guardians, numbers 1–19 for the monitored sessions) and the derived responses appear in the datasets.
 - No image, video or audio of a participant is included in this repository.
 - Information security controls follow ISO/IEC 27001:2022 (see `ethics/privacy-impact-assessment.md`).
 

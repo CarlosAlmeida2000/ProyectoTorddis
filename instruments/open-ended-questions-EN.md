@@ -1,26 +1,18 @@
-# Open-ended questions — English version
+# Open-ended questions — English translation
 
-Free-text questions attached to the SUS questionnaire to elicit qualitative feedback on the strengths of the Torddis system and its areas for improvement.
+English translation of the eight free-text questions that the 19 guardians answered at the end of the SUS questionnaire, once per guardian. The Spanish text as administered is in `open-ended-questions-ES.md`. Source: the original evaluation workbook, `../evaluation/Resultados de evaluaciones.xlsx`., sheet "Preguntas abiertas".
 
 ## Questions
 
-1. Which aspects of the Torddis system did you find most useful during the supervision session?
-2. Which aspects of the system did you find difficult or non-intuitive?
-3. Do you think the student behaved differently knowing that Torddis was observing him/her? In what way?
-4. Did you notice any moment in which the device failed to correctly recognise the student, his/her facial expression, drowsiness state or any object? Please describe the situation.
-5. What changes would you suggest to the mobile application to make it easier to use?
-6. What changes would you suggest to the IoT device (shape, size, colours, sound) so that it is better accepted by the child?
-7. Do you think Torddis complements or replaces your role as a tutor? Please explain.
-8. Would you recommend Torddis to other families? Why or why not?
+1. In general, what is your opinion about the system?
+2. Did you like the sounds and/or lights included in the Torddis device? Please answer yes or no and give a reason.
+3. Did you like the screen design of the Torddis mobile application? Please answer yes or no and give a reason.
+4. Is the way in which the data on your child's distraction monitoring are displayed in the Torddis mobile application appropriate? Please answer yes or no and give your suggestions.
+5. Do you believe this system could help improve your child's concentration and keep you informed when he or she is distracted? Please answer yes or no and give a reason.
+6. Do you think there is anything that should be improved in the Torddis system (device and mobile application)? If so, what?
+7. Would you be willing to continue using the Torddis system? Please answer yes or no and give a reason.
+8. Would you recommend this system to other people interested in monitoring children's distraction while they do their schoolwork? Please answer yes or no and give a reason.
 
-## Redaction and pseudonymisation protocol
+## Responses
 
-Before depositing the responses in the repository, the following types of identifiable information are replaced:
-
-- Proper names of people → `[NAME]`
-- Geographical names finer than the province → `[PLACE]`
-- School names → `[SCHOOL]`
-- Workplace names → `[WORKPLACE]`
-- Addresses, phone numbers or any contact detail → `[CONTACT]`
-
-This protocol is described in more detail in `../ethics/data-management-plan.md`.
+The 152 responses (19 guardians × 8 questions) are in `../data/raw/open-ended-responses.csv`, keyed by the guardian's pseudonymous identifier (`P01`–`P19`) and the question number. Identifiable information (names of people, places finer than the province, schools, workplaces and contact details) was replaced before deposition; the protocol is described in `../ethics/data-management-plan.md`.

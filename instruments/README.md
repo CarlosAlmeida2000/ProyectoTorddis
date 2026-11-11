@@ -6,14 +6,14 @@ This directory contains the four instruments used to collect the empirical data 
 
 | File | Language | Description |
 |------|----------|-------------|
-| `SUS-questionnaire-EN.md` | English | Original 10-item System Usability Scale (SUS) by Brooke (1996). |
-| `SUS-questionnaire-ES.md` | Spanish | Version of the SUS administered to the 19 participating guardians. |
+| `SUS-questionnaire-EN.md` | English | System Usability Scale (SUS), English translation of the administered items. |
+| `SUS-questionnaire-ES.md` | Spanish | SUS as administered to the 19 participating guardians (verbatim). |
 | `demographic-survey-EN.md` | English | Demographic survey (English translation). |
-| `demographic-survey-ES.md` | Spanish | Demographic survey collected before the pilot session (tutor age, gender, education, occupation, area of residence, internet type, supervision time, child's age). |
+| `demographic-survey-ES.md` | Spanish | Demographic survey as administered (verbatim), plus the household and child data recorded by the team. |
 | `effectiveness-likert-EN.md` | English | Effectiveness Likert questionnaire (English translation). |
-| `effectiveness-likert-ES.md` | Spanish | Seven-item Likert questionnaire designed *ad hoc* to assess the effectiveness of Torddis (Statements 1--7). |
+| `effectiveness-likert-ES.md` | Spanish | Seven-item Likert questionnaire as administered (verbatim), Statements 1–7. |
 | `open-ended-questions-EN.md` | English | Open-ended questions (English translation). |
-| `open-ended-questions-ES.md` | Spanish | Eight open-ended questions attached to the SUS to elicit qualitative feedback on strengths and areas for improvement. |
+| `open-ended-questions-ES.md` | Spanish | Eight open-ended questions attached to the SUS, as administered (verbatim). |
 
 ## Reuse
 
@@ -21,4 +21,4 @@ You are welcome to translate, adapt or extend these instruments for your own stu
 
 ## Provenance and translations
 
-The Spanish versions were prepared by the research team and reviewed by an education professional prior to administration. No formal back-translation or cross-cultural validation of the *ad hoc* effectiveness questionnaire was performed within the scope of this pilot study.
+The Spanish files reproduce verbatim the text administered to the participants, taken from the original evaluation workbook `../evaluation/Resultados de evaluaciones.xlsx`. The English files are translations prepared by the research team for international readers. No back-translation or cross-cultural validation was performed.
